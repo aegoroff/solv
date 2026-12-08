@@ -2,7 +2,6 @@
 name = "solv"
 description = "SOLution Validation tool that analyzes Microsoft Visual Studio solutions"
 repository = "https://github.com/aegoroff/solv"
-homepage = "https://github.com/aegoroff/solv"
 version = "0.23.1"
 authors = ["egoroff <egoroff@gmail.com>"]
 edition = "2024"
